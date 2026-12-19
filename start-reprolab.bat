@@ -1,4 +1,4 @@
-@echo off
+﻿@echo off
 setlocal
 set "ROOT=%~dp0"
 if not exist "%ROOT%backend\.venv\Scripts\python.exe" (

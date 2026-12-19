@@ -1,4 +1,4 @@
-# Contributing
+﻿# Contributing
 
 Thanks for helping improve ReproLab. Keep changes focused on truthful, evidence-based local research workflows.
 
