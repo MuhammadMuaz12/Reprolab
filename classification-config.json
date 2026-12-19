@@ -1,0 +1,12 @@
+{
+  "name": "Logistic regression example",
+  "algorithm": "logistic_regression",
+  "target_column": "label",
+  "text_column": null,
+  "random_seed": 42,
+  "test_size": 0.2,
+  "parameters": {
+    "C": 1.0,
+    "max_iter": 1000
+  }
+}
